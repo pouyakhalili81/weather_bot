@@ -1,7 +1,7 @@
 import requests
 from datetime import datetime,timezone
 
-api_key = '186b3499612f525c01dcdb61aeb6ded2'
+api_key = 'place your api key from open weather'
 
 def main_current_weather(city_name):
     url = f'https://api.openweathermap.org/data/2.5/weather?q={city_name}&appid={api_key}&units=metric&lang=en'

@@ -5,7 +5,7 @@ from main_request import *
 
 
 
-API_TOKEN = '7139019632:AAG9CANQr__bar7E6ezo517VZWMT2IpQJKs'
+API_TOKEN = 'place your api token'
 bot = telebot.TeleBot(API_TOKEN)
 
 def weather(city_name):
@@ -32,7 +32,7 @@ bot.set_update_listener(listener)
 def introduction(message):
     cid = message.chat.id
     first_name = message.chat.first_name
-    keyboard = ReplyKeyboardMarkup()
+    keyboard = ReplyKeyboardMarkup(resize_keyboard=True)
     keyboard.add('MAIN WEATHER 🌤\n(STATUS,TEMPERATUE,WIND SPEED)')
     keyboard.add('5-DAYS FORECAST🌤👀\n(STATUS,TEMPERATUE,WIND SPEED)')
     keyboard.add('AIR POLLUTION😷\n(ELEMENTS IN THE AIR)')
